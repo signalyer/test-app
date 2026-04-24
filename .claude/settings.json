@@ -1,0 +1,7 @@
+{
+  "inherit_global": true,
+  "project_mode": true,
+  "project_context": ".claude/project-context.md",
+  "allow_project_overrides": true,
+  "require_approval_for_writes": true
+}
